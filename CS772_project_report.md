@@ -1,8 +1,5 @@
 # Grounded or Guessing? Quantifying How Retrieval Quality Drives LLM Hallucination
 
-A scoped-down instance of the CS772 RAG-hallucination design. Every number below is
-script output from a single run (`bash run_all.sh`, 346 s wall-clock on 4×A100-80GB);
-nothing is estimated or hand-entered.
 
 ---
 
